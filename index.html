@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Khitanan - [NAMA ANAK]</title>
+<style>
+*{box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+body{margin:0;background:#0B2E16;color:#fff;text-align:center;overflow-x:hidden}
+.hidden{display:none!important}
+/* COVER */
+#cover{position:fixed;inset:0;background:linear-gradient(180deg,#0B2E16,#123F1B);z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+#cover h1{font-size:34px;margin:8px 0;letter-spacing:1px}
+#cover p{opacity:.85;margin:4px 0}
+.btn-buka{background:#D4AF37;color:#000;border:none;padding:15px 30px;border-radius:30px;font-weight:800;font-size:16px;margin-top:20px;cursor:pointer;box-shadow:0 5px 20px rgba(212,175,55,.4)}
+/* ISI */
+.hero{padding:50px 20px 20px}
+.hero h1{font-size:36px;margin:10px 0}
+.hero span{color:#D4AF37}
+.card{background:#fff;color:#222;margin:16px;border-radius:20px;padding:20px;text-align:left}
+.card h2{text-align:center;color:#123F1B;margin-top:0}
+.card img{width:100%;border-radius:14px;margin-bottom:10px}
+.center{text-align:center}
+.btn{display:block;text-align:center;background:#25D366;color:#fff;padding:14px;border-radius:12px;text-decoration:none;font-weight:800;margin:10px 0}
+.btn-gold{background:#D4AF37;color:#000}
+.btn-dark{background:#123F1B}
+.count{font-size:22px;font-weight:800;text-align:center;color:#123F1B}
+.galeri{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.galeri img{height:140px;object-fit:cover}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #ddd;margin-bottom:10px;font-size:14px}
+.footer{padding:20px;opacity:.7;font-size:12px}
+.music{position:fixed;bottom:16px;right:16px;z-index:99;background:#D4AF37;color:#000;width:48px;height:48px;border-radius:50%;border:none;font-size:20px;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+
+<!-- ============ GANTI DI SINI AJA ============ -->
+<!-- NAMA ANAK, AYAH, IBU, TANGGAL, TEMPAT -->
+
+<!-- COVER -->
+<div id="cover">
+  <p>✨ UNDANGAN KHITANAN ✨</p>
+  <p style="font-size:60px;margin:10px">🕌</p>
+  <h1>[NAMA ANAK]</h1>
+  <p>Putra dari Bapak [NAMA AYAH]<br>& Ibu [NAMA IBU]</p>
+  <p style="margin-top:14px">[TANGGAL ACARA, CONTOH: Minggu, 20 Desember 2026]</p>
+  <p style="font-size:13px">Kepada Yth.<br><b id="namaTamu">Tamu Undangan</b></p>
+  <button class="btn-buka" onclick="bukaUndangan()">💌 Buka Undangan</button>
+</div>
+
+<!-- ISI -->
+<div class="hero">
+  <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p style="font-size:13px;opacity:.8">Dengan memohon rahmat & ridho Allah SWT,<br>kami bermaksud mengundang Bapak/Ibu/Saudara/i<br>untuk hadir dalam acara Khitanan putra kami:</p>
+  <h1>[NAMA ANAK] <span>✨</span></h1>
+  <p>Putra dari Bapak [NAMA AYAH] & Ibu [NAMA IBU]</p>
+</div>
+
+<div class="card">
+  <h2>📸 Galeri</h2>
+  <div class="galeri">
+    <!-- GANTI foto1.jpg, foto2.jpg DLL DENGAN FILE FOTO YANG KAMU UPLOAD -->
+    <img src="foto1.jpg" onerror="this.src='https://via.placeholder.com/300x300?text=Foto+1'">
+    <img src="foto2.jpg" onerror="this.src='https://via.placeholder.com/300x300?text=Foto+2'">
+    <img src="foto3.jpg" onerror="this.src='https://via.placeholder.com/300x300?text=Foto+3'">
+    <img src="foto4.jpg" onerror="this.src='https://via.placeholder.com/300x300?text=Foto+4'">
+  </div>
+</div>
+
+<div class="card">
+  <h2>📅 Waktu & Tempat</h2>
+  <p class="center"><b>[HARI], [TANGGAL] [BULAN] [TAHUN]</b><br>🕘 Pukul [JAM] - Selesai<br>📍 [NAMA TEMPAT]<br>[ALAMAT LENGKAP]</p>
+  <p class="count" id="countdown">Loading...</p>
+  <a class="btn btn-dark" href="https://maps.google.com/?q=[ALAMAT BUAT MAPS]" target="_blank">📍 Buka Google Maps</a>
+</div>
+
+<div class="card">
+  <h2>✅ RSVP - Konfirmasi Hadir</h2>
+  <input id="namaRSVP" placeholder="Nama kamu...">
+  <select id="hadirRSVP"><option value="Hadir">✅ Saya Akan Hadir</option><option value="Tidak Bisa Hadir">😢 Tidak Bisa Hadir</option></select>
+  <textarea id="pesanRSVP" placeholder="Ucapan / Doa buat si adek..."></textarea>
+  <a class="btn" href="#" onclick="kirimRSVP();return false;">Kirim via WhatsApp</a>
+</div>
+
+<div class="card">
+  <h2>💌 Amplop Digital</h2>
+  <p class="center">Doa restu Anda adalah hadiah terindah.<br>Namun jika berkenan memberi tanda kasih:</p>
+  <div style="background:#f7f7f7;padding:14px;border-radius:12px;text-align:center">
+    <b>[NAMA BANK - CONTOH: DANA / BRI]</b><br>
+    <span style="font-size:20px;font-weight:800;letter-spacing:1px">[NOMOR REKENING]</span><br>
+    a.n [NAMA PEMILIK REKENING]<br><br>
+    <button onclick="salinRek()" style="background:#123F1B;color:#fff;border:none;padding:10px 20px;border-radius:20px;font-weight:700">📋 Salin Nomor</button>
+    <p id="salinOk" style="color:green;font-weight:700;display:none">Tersalin! ✅</p>
+  </div>
+</div>
+
+<div class="footer">© 2026 [NAMA ANAK] - Khitanan<br>Dibuat dengan ❤️ untuk keluarga</div>
+
+<button class="music" id="btnMusic" onclick="toggleMusic()">🎵</button>
+<audio id="lagu" loop><source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3" type="audio/mpeg"></audio>
+
+<script>
+// === YANG WAJIB KAMU GANTI ===
+let NO_WA = "6281234567890"; // GANTI NOMOR WA KAMU, format 62...
+let TANGGAL_ACARA = "2026-12-20T09:00:00"; // GANTI: Tahun-Bulan-TanggalTJam
+let NO_REK = "[NOMOR REKENING]"; // GANTI BUAT TOMBOL SALIN
+
+// === JANGAN DIUBAH KE BAWAH ===
+let params = new URLSearchParams(window.location.search);
+if(params.get('to')){ document.getElementById('namaTamu').innerText = params.get('to'); }
+function bukaUndangan(){
+  document.getElementById('cover').classList.add('hidden');
+  document.getElementById('lagu').play().catch(()=>{});
+  window.scrollTo(0,0);
+}
+function toggleMusic(){
+  let a = document.getElementById('lagu');
+  if(a.paused){ a.play(); document.getElementById('btnMusic').innerText='🎵'; }
+  else{ a.pause(); document.getElementById('btnMusic').innerText='🔇'; }
+}
+function kirimRSVP(){
+  let n = document.getElementById('namaRSVP').value || "Tamu";
+  let h = document.getElementById('hadirRSVP').value;
+  let p = document.getElementById('pesanRSVP').value || "-";
+  let teks = "Halo, saya "+n+" - Konfirmasi: "+h+" - Pesan: "+p;
+  window.open("https://wa.me/"+NO_WA+"?text="+encodeURIComponent(teks));
+}
+function salinRek(){
+  navigator.clipboard.writeText(NO_REK);
+  document.getElementById('salinOk').style.display='block';
+}
+let target = new Date(TANGGAL_ACARA).getTime();
+setInterval(()=>{
+  let d = target - new Date().getTime();
+  if(d<0){ document.getElementById('countdown').innerHTML="Acara Sudah Dimulai! 🎉"; return; }
+  let hari = Math.floor(d/(1000*60*60*24));
+  let jam = Math.floor((d%(1000*60*60*24))/(1000*60*60));
+  let menit = Math.floor((d%(1000*60*60))/(1000*60));
+  let detik = Math.floor((d%(1000*60))/1000);
+  document.getElementById('countdown').innerHTML = hari+" Hari : "+jam+" Jam : "+menit+" Menit : "+detik+" Detik";
+},1000);
+</script>
+</body>
+</html>
