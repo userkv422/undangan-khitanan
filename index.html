@@ -2,86 +2,185 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 body{
 margin:0;
-background:#efe8dd;
+background:#f3efe8;
 text-align:center;
-font-family:serif;
-color:#6b5844;
+font-family:Jost,sans-serif;
+color:#5a554d;
+}
+.wrap{max-width:430px;margin:auto;background:#fffdfa}
+.cover{
+min-height:100vh;
+padding:50px 24px 30px;
+box-sizing:border-box;
+background:#fffdfa;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
 }
 .b{
-background:#fdfaf6;
-margin:12px;
-padding:25px;
+background:#fffdfa;
+padding:42px 22px;
+border-bottom:1px solid #eee6d8;
+}
+.small{
+letter-spacing:4px;
+font-size:10px;
+color:#a08c6a;
 }
 img{
-width:170px;
-height:230px;
+width:220px;
+height:300px;
 object-fit:cover;
-border-radius:90px 90px 10px 10px;
-border:1px solid #d4b98c;
-padding:5px;
+border-radius:130px 130px 8px 8px;
+border:1px solid #d8c9a8;
+padding:8px;
 background:#fff;
 }
 h1{
-font-size:45px;
-color:#8a6a3b;
-margin:10px;
+font-family:'Cormorant Garamond',serif;
+font-size:44px;
+color:#4a4033;
+margin:10px 0;
+font-weight:500;
+line-height:1.1;
 }
+h2{
+font-family:'Cormorant Garamond',serif;
+font-size:32px;
+color:#4a4033;
+margin:5px;
+font-weight:500;
+}
+.script{
+font-family:'Great Vibes',cursive;
+font-size:38px;
+color:#a08c6a;
+margin:0;
+}
+.line{width:40px;height:1px;background:#c9b896;margin:18px auto}
 button{
-background:#8a6a3b;
+background:#4a4033;
 color:#fff;
 border:0;
-padding:12px 25px;
-border-radius:30px;
+padding:14px 34px;
+font-size:11px;
+letter-spacing:3px;
+}
+.count{display:flex;justify-content:center;gap:8px}
+.count div{
+border:1px solid #e8ddc8;
+width:64px;
+padding:14px 0;
+}
+.count b{font-family:'Cormorant Garamond',serif;font-size:28px;display:block;color:#4a4033}
+.count span{font-size:9px;letter-spacing:2px;color:#a08c6a}
+input,textarea,select{
+width:100%;
+padding:13px;
+margin:6px 0;
+border:1px solid #e8ddc8;
+background:#fff;
+font-family:Jost,sans-serif;
+box-sizing:border-box;
 }
 </style>
 </head>
 <body>
-  <div class="b">
-<p>
-SUGENG RAWUH<br>
-WALIMATUL KHITAN
-</p>
+<div class="wrap">
+  <div class="cover" id="cover">
+<p class="small">WALIMATUL KHITAN</p>
+<p class="script">Sugeng Rawuh</p>
+<h1>[ NAMA ]</h1>
+<div class="line"></div>
 <img src="foto1.jpg">
-<h1>[NAMA]</h1>
-<p>[TANGGAL] • [KOTA]</p>
-<p>
-Kepada<br>
-<b>Nama Tamu</b>
-</p>
-<button onclick="document.getElementById('i').style.display='block';this.parentElement.style.display='none'">
-BUKA UNDANGAN
-</button>
+<p style="margin-top:20px;font-size:13px">[TANGGAL] • [KOTA]</p>
+<div style="border:1px solid #e8ddc8;padding:16px;margin:18px 0;width:100%;box-sizing:border-box">
+<p style="font-size:11px;margin:0;color:#999">Kepada Yth<br>Bapak / Ibu / Saudara/i</p>
+<b id="tamu" style="font-size:20px;font-family:'Cormorant Garamond',serif">Tamu Undangan</b>
+</div>
+<button onclick="document.getElementById('i').style.display='block';document.getElementById('cover').style.display='none';window.scrollTo(0,0)">BUKA UNDANGAN</button>
 </div>
 <div id="i" style="display:none">
 <div class="b">
-<h2>Putra Kami</h2>
-<h1 style="font-size:38px">[NAMA]</h1>
-<p>
-Putra dari<br>
-<b>[AYAH]</b> & <b>[IBU]</b>
+<p class="small">BISMILLAH</p>
+<p class="script">Putra Kami</p>
+<h2>[NAMA]</h2>
+<div class="line"></div>
+<img src="foto1.jpg">
+<p style="font-size:13px;line-height:1.9;color:#888">
+Dengan memohon rahmat Allah SWT,<br>
+kami bermaksud mengkhitankan<br>
+putra kami tercinta,
 </p>
+<p>Putra dari<br><b>[AYAH]</b><br>&<br><b>[IBU]</b></p>
 </div>
 <div class="b">
-<h2>Save The Date</h2>
-<p>
-[TANGGAL]<br>
-[JAM]<br>
+<p class="small">SAVE THE DATE</p>
+<h2>Menuju Hari Bahagia</h2>
+<div class="line"></div>
+<div class="count">
+<div><b id="d">00</b><span>HARI</span></div>
+<div><b id="h">00</b><span>JAM</span></div>
+<div><b id="m">00</b><span>MENIT</span></div>
+<div><b id="s">00</b><span>DETIK</span></div>
+</div>
+<br>
+<p style="line-height:2;font-size:14px">
+<b>[TANGGAL]</b><br>
 [TEMPAT]<br>
-[ALAMAT]
+[ALAMAT]<br>
+⏰ [JAM] WIB
 </p>
-<a href="https://maps.google.com/?q=[ALAMAT]">
-<button>LOKASI</button>
-</a>
+<br>
+<a href="https://maps.google.com/?q=[ALAMAT]"><button>LIHAT LOKASI</button></a>
 </div>
 <div class="b">
-<p>
-Matur Nuwun<br>
-<b>[AYAH] & [IBU]</b>
+<p class="small">GALERI</p>
+<h2>Momen Si Kecil</h2>
+<div class="line"></div>
+<img src="foto1.jpg" style="width:100%;height:200px;border-radius:8px">
+<br><br>
+<img src="foto1.jpg" style="width:100%;height:200px;border-radius:8px">
+</div>
+<div class="b">
+<p class="small">RSVP & DOA</p>
+<h2>Konfirmasi Kehadiran</h2>
+<div class="line"></div>
+<input id="nama" placeholder="Nama Kamu">
+<select><option>Hadir</option><option>InsyaAllah Hadir</option><option>Berhalangan</option></select>
+<textarea placeholder="Tulis doa untuk si kecil..."></textarea>
+<button onclick="alert('Matur Nuwun! Doamu sudah terkirim ❤')">KIRIM DOA</button>
+</div>
+<div class="b" style="border-bottom:0">
+<p class="script">Matur Nuwun</p>
+<h2>Sampun Rawuh</h2>
+<div class="line"></div>
+<p style="font-size:13px;line-height:1.9;color:#888">
+Terima kasih sudah hadir & mendoakan.<br>
+Mugi Gusti paring berkah.
 </p>
+<b>[AYAH] & [IBU]</b>
 </div>
 </div>
+</div>
+<script>
+var p=new URLSearchParams(location.search);
+var to=p.get('to');
+if(to){document.getElementById('tamu').innerText=to}
+var target=new Date('2026-12-20T09:00:00').getTime();
+setInterval(function(){
+var n=new Date().getTime();
+var j=target-n;
+document.getElementById('d').innerText=Math.floor(j/86400000);
+document.getElementById('h').innerText=Math.floor(j%86400000/3600000);
+document.getElementById('m').innerText=Math.floor(j%3600000/60000);
+document.getElementById('s').innerText=Math.floor(j%60000/1000);
+},1000);
+</script>
 </body>
 </html>
