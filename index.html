@@ -2,142 +2,78 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Khitanan Alif - 28 Desember 2026</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khitanan Arya - Undangan</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#20130b;font-family:'Jost',sans-serif;color:#3a2415}
-.wrap{max-width:430px;margin:0 auto;background:#f6ecd2}
-
-/* ===== COVER ===== */
-.cover{
-  min-height:100vh;
-  background:url('bg.jpg') center center / cover no-repeat;
-  display:flex;align-items:center;justify-content:center;
-  padding:24px 18px;
-}
-.cover-box{
-  width:100%;text-align:center;
-  background:rgba(250,244,220,.88);
-  border:1.5px solid #b8963a;
-  outline:1px solid #e8d9a8;outline-offset:6px;
-  padding:36px 18px 30px;
-}
-.cover .small{letter-spacing:5px;font-size:11px;color:#7a5516}
-.script{font-family:'Great Vibes',cursive;font-size:40px;color:#8a6420;line-height:1.2}
-.cover h1{font-family:'Cormorant Garamond',serif;font-size:76px;line-height:1;color:#6b4a12;letter-spacing:2px}
-.cover .date{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:700;letter-spacing:4px;color:#6b4a12}
-.line{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px auto}
-.line i{width:55px;height:1px;background:#b8963a;display:block}
-.line span{color:#a17a2e;font-size:12px}
-.btn{display:inline-block;background:linear-gradient(#a17a2e,#6b4a12);color:#fff;border:1px solid #e8c873;padding:15px 32px;border-radius:30px;letter-spacing:2px;font-size:12px;font-weight:500;cursor:pointer;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.tamu-nama{font-family:'Cormorant Garamond',serif;font-size:27px;color:#6b4a12;display:block;margin:12px 0 18px}
-
-/* ===== ISI ===== */
-.page{padding:16px;background:#f6ecd2}
-.card{min-height:calc(100vh - 32px);background:#fdf6e0;border:2px solid #b8963a;outline:1px solid #e8d9a8;outline-offset:5px;padding:34px 20px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
-.card h2{font-family:'Cormorant Garamond',serif;font-size:34px;color:#6b4a12;line-height:1.1}
-.card p{font-size:13.5px;line-height:1.85;color:#5a3f1a}
-.foto{width:205px;height:265px;object-fit:cover;border:4px solid #fff;outline:2px solid #b8963a;box-shadow:0 10px 25px rgba(0,0,0,.18);margin:10px 0}
-.box{width:100%;background:#fffdf4;border:1px solid #d9c48a;padding:18px;line-height:1.8}
-.count{display:flex;justify-content:center;gap:8px;width:100%}
-.count div{flex:1;max-width:68px;padding:12px 0;background:#6b4a12;color:#ffeaa0;border:1px solid #e8c873}
-.count b{font-family:'Cormorant Garamond',serif;font-size:26px;display:block;line-height:1}
-.count span{font-size:9px;letter-spacing:1px}
-.timeline{width:100%;text-align:left;line-height:2.2;font-size:13.5px}
-.timeline b{color:#6b4a12}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
-.gallery img{width:100%;height:155px;object-fit:cover;border:3px solid #fff;outline:1px solid #b8963a}
-input,textarea,select{width:100%;padding:14px;margin:6px 0;border:1px solid #d9c48a;background:#fff;border-radius:10px;font-family:'Jost',sans-serif;font-size:14px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f3e9d8;color:#3d2b1f}
+h1,h2{font-family:'Playfair Display',serif}
+.cover{min-height:100vh;background:url('bg2.jpg') center top/cover no-repeat;display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;position:relative}
+.cover::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom, rgba(255,250,240,.15), rgba(255,250,240,0))}
+.cover-box{position:relative;z-index:2;background:rgba(255,252,245,.88);border:2px solid #b9975b;border-radius:22px;padding:32px 22px;max-width:420px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.cover-box small{letter-spacing:3px;color:#8a6d3b;font-size:11px}
+.cover-box h1{font-size:34px;line-height:1.15;margin:12px 0;color:#5b3a1a}
+.cover-box p{font-size:13px;line-height:1.6}
+.btn{display:inline-block;margin-top:18px;background:#6b3a1f;color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:600;font-size:14px}
+.page{min-height:100vh;background:url('bg2.jpg') center/cover fixed;padding:22px 16px;display:flex;align-items:center;justify-content:center}
+.card{background:rgba(255,252,245,.92);border:1.5px solid #c9a86a;border-radius:20px;padding:28px 20px;max-width:460px;width:100%;text-align:center;box-shadow:0 8px 25px rgba(0,0,0,.12)}
+.card h2{font-size:24px;color:#5b3a1a;margin-bottom:12px}
+.card p{font-size:13.5px;line-height:1.7}
+.divider{width:50px;height:2px;background:#c9a86a;margin:14px auto}
+.nama{font-size:26px;font-family:'Playfair Display',serif;color:#6b3a1f}
+.tgl{background:#6b3a1f;color:#fff;border-radius:14px;padding:14px;margin:16px 0}
+.tgl b{font-size:28px}
+.maps{display:inline-block;margin-top:12px;background:#fff;border:1px solid #c9a86a;color:#6b3a1f;padding:10px 18px;border-radius:20px;text-decoration:none;font-size:13px}
+input,textarea{width:100%;padding:11px;border-radius:10px;border:1px solid #d9c8a8;margin-top:8px;font-family:'Poppins',sans-serif}
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<!-- COVER -->
 <div class="cover" id="cover">
   <div class="cover-box">
-    <p class="small">WALIMATUL KHITAN</p>
-    <p class="script" style="margin-top:12px">The Khitanan of</p>
-    <h1>ALIF</h1>
-    <p style="color:#a17a2e;font-size:18px;margin:6px 0">✦ 🌹 ✦</p>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <p class="date">28 . 12 . 2026</p>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <p style="font-size:12.5px;line-height:1.7">Dengan memohon rahmat Allah SWT,<br>kami mengundang Bapak / Ibu / Saudara/i</p>
-    <b class="tamu-nama" id="tamu">Tamu Undangan</b>
-    <button class="btn" onclick="document.getElementById('isi').style.display='block';document.getElementById('cover').style.display='none';window.scrollTo(0,0)">✦ BUKA UNDANGAN ✦</button>
+    <small>UNDANGAN KHITANAN</small>
+    <p style="margin-top:10px">Dengan memohon rahmat Allah SWT</p>
+    <h1>Arya<br>Pradana</h1>
+    <p>Putra dari Bapak & Ibu<br><b>Bapak ... & Ibu ...</b></p>
+    <p style="margin-top:10px;color:#8a6d3b"><b>Minggu, 14 Desember 2026</b></p>
+    <a class="btn" href="#acara" onclick="document.getElementById('acara').scrollIntoView({behavior:'smooth'})">BUKA UNDANGAN</a>
+    <p style="font-size:11px;margin-top:14px;color:#888">Kepada Yth. Bapak/Ibu/Saudara/i</p>
   </div>
 </div>
 
-<!-- ISI -->
-<div id="isi" style="display:none">
-
-  <div class="page"><div class="card">
-    <p class="script">Putra Kami</p><h2>ALIF</h2>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <img class="foto" src="foto1.jpg" alt="Alif">
-    <p style="margin-top:10px">Dengan memohon rahmat Allah SWT,<br>kami mengkhitankan putra kami,</p>
-    <p style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:#6b4a12;margin:6px 0">Muhammad Alif Pratama</p>
-    <p>Putra dari <b>[AYAH]</b> &amp; <b>[IBU]</b></p>
-  </div></div>
-
-  <div class="page"><div class="card">
-    <p class="script">Akad / Acara</p><h2>Khitanan</h2>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <div class="box"><b style="font-size:16px">Minggu, 28 Desember 2026</b><br>09.00 WIB — Selesai<br><br><b>[TEMPAT]</b><br>[ALAMAT]<br>Tasikmalaya</div>
-    <p style="margin:16px 0 12px">Dresscode : Batik / Coklat Emas</p>
-    <div class="count"><div><b id="d">00</b><span>HARI</span></div><div><b id="h">00</b><span>JAM</span></div><div><b id="m">00</b><span>MENIT</span></div><div><b id="s">00</b><span>DETIK</span></div></div>
-    <br><a class="btn" href="https://maps.google.com/?q=[ALAMAT]">LIHAT LOKASI</a>
-  </div></div>
-
-  <div class="page"><div class="card">
-    <p class="script">Khitan Journey</p><h2>Perjalanan Alif</h2>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <div class="box timeline">
-      <b>2019 •</b> Kelahiran Alif<br>
-      <b>2023 •</b> Pertama Kali Mengaji<br>
-      <b>2024 •</b> Belajar Mandiri &amp; Berani<br>
-      <b>2026 •</b> Siap Menuju Pendewasaan
-    </div>
-    <p class="script" style="font-size:28px;margin-top:16px">Dengan doa, kami rayakan langkah ini</p>
-  </div></div>
-
-  <div class="page"><div class="card">
-    <h2>Galeri</h2>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <div class="gallery"><img src="foto1.jpg"><img src="foto1.jpg"><img src="foto1.jpg"><img src="foto1.jpg"></div>
-  </div></div>
-
-  <div class="page"><div class="card">
-    <h2>Konfirmasi</h2>
-    <div class="line"><i></i><span>◆</span><i></i></div>
-    <input placeholder="Nama Kamu">
-    <select><option>Hadir</option><option>Berhalangan</option></select>
-    <textarea rows="3" placeholder="Doa untuk Alif"></textarea>
-    <button class="btn" onclick="alert('Doamu terkirim! Terima kasih.')">KIRIM</button>
-    <p class="script" style="margin-top:22px">Terima Kasih</p>
-    <h2>Matur Nuwun</h2>
-    <p>[AYAH] &amp; [IBU]</p>
-  </div></div>
-
-</div>
+<div class="page" id="acara">
+  <div class="card">
+    <h2>Putra Kami</h2>
+    <div class="divider"></div>
+    <p>Dengan penuh syukur, kami bermaksud mengkhitankan putra kami tercinta:</p>
+    <p class="nama" style="margin-top:14px">Arya Pradana</p>
+    <p style="margin-top:6px">Putra Pertama dari<br><b>Bapak ... & Ibu ...</b></p>
+    <div class="divider"></div>
+    <p>Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+  </div>
 </div>
 
-<script>
-var p = new URLSearchParams(location.search);
-var t = p.get('to');
-if(t) document.getElementById('tamu').innerText = t;
-var target = new Date('2026-12-28T09:00:00').getTime();
-setInterval(function(){
-  var j = target - new Date().getTime();
-  if(j<0) j=0;
-  document.getElementById('d').innerText = Math.floor(j/86400000);
-  document.getElementById('h').innerText = Math.floor(j%86400000/3600000);
-  document.getElementById('m').innerText = Math.floor(j%3600000/60000);
-  document.getElementById('s').innerText = Math.floor(j%60000/1000);
-},1000);
-</script>
+<div class="page">
+  <div class="card">
+    <h2>Waktu & Tempat</h2>
+    <div class="divider"></div>
+    <div class="tgl"><small>AHAD</small><br><b>14</b><br>DESEMBER 2026<br><small>08.00 WIB - Selesai</small></div>
+    <p><b>Kediaman Mempelai</b><br>Jl. ... , Tasikmalaya<br>Jawa Barat</p>
+    <a class="maps" href="https://maps.google.com/?q=Tasikmalaya" target="_blank">📍 Lihat Google Maps</a>
+  </div>
+</div>
+
+<div class="page">
+  <div class="card">
+    <h2>Konfirmasi Kehadiran</h2>
+    <div class="divider"></div>
+    <input placeholder="Nama Anda">
+    <textarea placeholder="Ucapan / Doa untuk Arya" rows="3"></textarea>
+    <a class="btn" href="#" onclick="alert('Terima kasih! Doa Anda sudah terkirim.');return false;">KIRIM DOA</a>
+    <p style="font-size:11px;margin-top:14px;color:#888">Kami yang berbahagia,<br><b>Keluarga Bapak ...</b></p>
+  </div>
+</div>
+
 </body>
 </html>
