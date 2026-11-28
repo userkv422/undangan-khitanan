@@ -1,77 +1,8 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tasyakuran Khitan - [NAMA ANAK]</title>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Poppins',sans-serif;background:#2b1a0e;color:#3b2410}
-.batik{background:#f7ecd0;background-image:repeating-linear-gradient(45deg,rgba(139,90,43,.07) 0 12px,transparent 12px 24px),repeating-linear-gradient(-45deg,rgba(139,90,43,.07) 0 12px,transparent 12px 24px)}
-.cover{position:fixed;inset:0;background:#2b1a0e;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;transition:1s;color:#f7ecd0}
-.cover.hide{transform:translateY(-100%)}
-.gunungan{font-size:60px}
-.foto{width:165px;height:205px;object-fit:cover;border-radius:120px 120px 14px 14px;border:5px solid #d4af5a;box-shadow:0 10px 30px rgba(0,0,0,.5);margin:16px 0;background:#fff}
-.script{font-family:'Great Vibes',cursive;font-size:50px;color:#e9c46a;line-height:1}
-.script2{font-family:'Great Vibes',cursive;font-size:34px;color:#5a3312}
-.wrap{max-width:480px;margin:auto;padding:10px 0 80px}
-.card{background:#fdf6e3;border:2px solid #c9a86a;border-radius:20px;padding:22px;margin:14px;box-shadow:0 8px 25px rgba(0,0,0,.25);text-align:center;position:relative}
-.card:before{content:"✦";position:absolute;top:8px;left:12px;color:#b8860b}.card:after{content:"✦";position:absolute;top:8px;right:12px;color:#b8860b}
-h2{font-family:'Playfair Display',serif;font-size:24px;color:#5a3312;letter-spacing:1px}
-.btn{background:#8a5a1a;color:#fff;border:none;padding:14px 26px;border-radius:30px;font-weight:700;font-size:15px;cursor:pointer}
-.btn-gold{background:#e9c46a;color:#3b2410}
-.count{display:flex;justify-content:center;gap:9px;margin-top:14px}
-.count div{background:#5a3312;color:#f7ecd0;padding:11px 7px;border-radius:12px;min-width:62px;border:1px solid #e9c46a}
-.count b{font-size:22px;display:block}
-.galeri{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.galeri img{width:100%;height:160px;object-fit:cover;border-radius:14px;border:2px solid #c9a86a}
-input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid #d8c08a;margin:8px 0;font-family:inherit;background:#fff}
-.musik{position:fixed;right:16px;bottom:16px;width:52px;height:52px;border-radius:50%;background:#e9c46a;border:2px solid #fff;font-size:22px;z-index:99}
-.nav{position:fixed;bottom:0;left:0;right:0;background:#2b1a0e;display:flex;justify-content:space-around;padding:10px;color:#f7ecd0;font-size:12px;z-index:90;max-width:480px;margin:auto}
-</style>
-</head>
-<body>
-
-<audio id="lagu" loop><source src="https://www.bensound.com/bensound-music/bensound-tenderness.mp3"></audio>
-<button class="musik" onclick="document.getElementById('lagu').play()">🎵</button>
-
-<!-- COVER -->
-<div class="cover" id="cover">
-<div class="gunungan">🛕</div>
-<p style="letter-spacing:3px;font-size:12px">TASYAKURAN</p>
-<div class="script">Walimatul Khitan</div>
-<img src="foto1.jpg" class="foto" onerror="this.src='https://via.placeholder.com/400x500?text=Foto+Anak'">
-<div class="script">[NAMA ANAK]</div>
-<p style="margin:8px 0">[TANGGAL ACARA]</p>
-<p style="font-size:12px">Kepada Yth<br>Bapak / Ibu / Saudara/i</p>
-<b style="font-size:19px;color:#e9c46a">Nama Tamu</b><br><br>
-<button class="btn btn-gold" onclick="buka()">✉️ Buka Undangan</button>
-<p style="font-size:11px;margin-top:14px;opacity:.7">ꦱꦸꦒꦼꦁꦫꦮꦸꦃ • Sugeng Rawuh</p>
-</div>
-
-<div class="wrap batik">
-
-<div class="card">
-<p>Assalamualaikum Wr. Wb</p>
-<p style="font-size:13px;margin-top:10px">Tanpa mengurangi rasa hormat kami, kami bermaksud mengkhitankan putra kami:</p>
-<img src="foto1.jpg" style="width:130px;height:165px;object-fit:cover;border-radius:80px 80px 12px 12px;border:4px solid #d4af5a;margin:14px 0" onerror="this.src='https://via.placeholder.com/300x400?text=Foto'">
-<div class="script2">[NAMA ANAK]</div>
-<p style="font-size:13px">Putra dari pasangan<br><b>[NAMA AYAH]</b> & <b>[NAMA IBU]</b></p>
-<p style="font-size:12px;margin-top:10px">ꦩꦸꦒꦶꦩꦸꦒꦶ • Mugi-mugi dados lare ingkang sholeh</p>
-</div>
-
-<div class="card">
-<h2>COUNTING THE DAYS</h2>
-<div class="count"><div><b id="d">00</b>Hari</div><div><b id="h">00</b>Jam</div><div><b id="m">00</b>Menit</div><div><b id="s">00</b>Detik</div></div>
-<p style="font-size:12px;margin-top:12px">Kirim ucapan untuk [NAMA ANAK]<br>serta konfirmasi kehadiran</p>
-<button class="btn" onclick="document.getElementById('rsvp').scrollIntoView({behavior:'smooth'})">Kirim Ucapan / RSVP</button>
-</div>
-
-<div class="card">
-<h2>SAVE THE DATE</h2>
-<p style="font-size:40px">📅</p>
-<b>[HARI, TANGGAL]</b><br>
-<p>⏰ [JAM] - Selesai<br>📍 [TEMPAT]<br>[ALAMAT LENGKAP]</p>
-<br>
-<a href="https://maps.google.com/?q=[ALAMAT]" target="_blank
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Khitan - [NAMA ANAK]</title><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;700&display=swap" rel="stylesheet"><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:#2b1a0e}.cover{position:fixed;inset:0;background:#2b1a0e;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#f7ecd0}.foto{width:160px;height:200px;object-fit:cover;border-radius:120px 120px 14px 14px;border:5px solid #d4af5a;margin:14px 0}.script{font-family:'Great Vibes',cursive;font-size:48px;color:#e9c46a;line-height:1}.card{background:#fdf6e3;border:2px solid #c9a86a;border-radius:18px;padding:20px;margin:14px;text-align:center}.btn{background:#e9c46a;color:#3b2410;border:none;padding:14px 26px;border-radius:30px;font-weight:700;font-size:15px}.btn2{background:#8a5a1a;color:#fff}.wrap{max-width:480px;margin:auto;padding:10px 0 80px}.count{display:flex;justify-content:center;gap:8px;margin-top:12px}.count div{background:#5a3312;color:#fff;padding:10px;border-radius:12px;min-width:60px}.count b{font-size:20px;display:block}input,textarea,select{width:100%;padding:12px;border-radius:12px;border:1px solid #ddd;margin:8px 0}</style></head><body>
+<div class="cover" id="cover"><p style="letter-spacing:3px;font-size:12px">TASYAKURAN</p><div class="script">Walimatul Khitan</div><img src="foto1.jpg" class="foto" onerror="this.src='https://via.placeholder.com/400x500?text=Foto+Anak'"><div class="script">[NAMA ANAK]</div><p style="margin:8px 0">[TANGGAL ACARA]</p><p style="font-size:12px">Kepada Yth<br>Bapak / Ibu / Saudara/i</p><b>Nama Tamu</b><br><br><button class="btn" onclick="document.getElementById('cover').style.display='none'">✉️ Buka Undangan</button><p style="font-size:11px;margin-top:12px">Sugeng Rawuh 🙏</p></div>
+<div class="wrap"><div class="card"><p>Assalamualaikum Wr. Wb</p><p style="font-size:13px;margin-top:10px">Kami bermaksud mengkhitankan putra kami:</p><div class="script" style="font-size:36px;color:#5a3312;margin:10px 0">[NAMA ANAK]</div><p style="font-size:13px">Putra dari<br><b>[NAMA AYAH]</b> & <b>[NAMA IBU]</b></p></div>
+<div class="card"><h2>COUNTING THE DAYS</h2><div class="count"><div><b id="d">00</b>Hari</div><div><b id="h">00</b>Jam</div><div><b id="m">00</b>Menit</div><div><b id="s">00</b>Detik</div></div></div>
+<div class="card"><h2>SAVE THE DATE</h2><p style="font-size:36px">📅</p><b>[HARI, TANGGAL]</b><p>⏰ [JAM]<br>📍 [TEMPAT]<br>[ALAMAT]</p><br><a href="https://maps.google.com/?q=[ALAMAT]" target="_blank"><button class="btn btn2">🗺️ Petunjuk Ke Lokasi</button></a></div>
+<div class="card"><h2>RSVP & UCAPAN</h2><input placeholder="Nama kamu"><textarea placeholder="Doa untuk si kecil..."></textarea><button class="btn" onclick="alert('Matur nuwun! 🙏')">Kirim Ucapan 💌</button></div>
+<div class="card"><p>Matur nuwun sudah hadir 🙏</p><br><b>[NAMA AYAH] & [NAMA IBU]</b></div></div>
+<script>let t=new Date("2026-06-10T10:00:00").getTime();setInterval(()=>{let n=new Date().getTime(),j=t-n;if(j<0)j=0;document.getElementById('d').innerText=Math.floor(j/86400000);document.getElementById('h').innerText=Math.floor(j%86400000/3600000);document.getElementById('m').innerText=Math.floor(j%3600000/60000);document.getElementById('s').innerText=Math.floor(j%60000/1000)},1000)</script></body></html>
