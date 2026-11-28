@@ -1,153 +1,77 @@
 <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#3a2415;text-align:center;font-family:Jost,sans-serif;color:#4a2f18;font-weight:300}
-.wrap{max-width:430px;margin:auto;background:#f9f1dd;position:relative}
-.frame{border:2px solid #b08d3e;margin:10px;padding:10px;border:1px solid #b08d3e;outline:1px solid #b08d3e;outline-offset:4px}
-.cover{min-height:100vh;padding:22px 12px;box-sizing:border-box;background:#f9f1dd;display:flex;flex-direction:column;justify-content:center}
-.b{padding:48px 20px;border-bottom:1px solid #e8dcc0;background:#f9f1dd}
-.script{font-family:'Great Vibes',cursive;font-size:34px;color:#a17a2e;margin:0}
-h1{font-family:'Cormorant Garamond',serif;font-size:72px;font-weight:600;color:#b08d3e;margin:0;line-height:1;letter-spacing:4px;text-shadow:1px 1px 0 #fff}
-h2{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:500;color:#8a6420;margin:6px}
-.small{letter-spacing:4px;font-size:11px;color:#8a6420}
-.line{width:180px;height:1px;background:#b08d3e;margin:16px auto;position:relative}
-.line:before,.line:after{content:"✦";position:absolute;top:-8px;color:#b08d3e;font-size:10px}
-.line:before{left:-8px}.line:after{right:-8px}
-button{background:#7a5516;color:#fff;border:0;padding:15px 34px;border-radius:30px;font-size:12px;letter-spacing:2px}
-.gold-box{border:1px solid #b08d3e;padding:18px;background:#fffdf4}
-.count{display:flex;justify-content:center;gap:10px}
-.count div{width:68px;padding:12px 0;background:#7a5516;color:#fff;border-radius:6px}
-.count b{font-family:'Cormorant Garamond',serif;font-size:26px;display:block}
-.count span{font-size:9px;letter-spacing:1px}
-.journey{text-align:left;line-height:2;font-size:14px}
-.journey b{color:#8a6420}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.gallery img{width:100%;height:150px;object-fit:cover;border-radius:4px;border:1px solid #d9c48a}
-input,textarea,select{width:100%;padding:14px;margin:6px 0;border:1px solid #d9c48a;background:#fff;font-family:Jost,sans-serif;box-sizing:border-box;border-radius:8px}
-.joglo{font-size:44px;line-height:1}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <div class="cover" id="cover">
-<div class="frame">
+*{box-sizing:border-box;margin:0} body{background:#2e1c0f;font-family:Jost,sans-serif;text-align:center;color:#3a2415}
+.wrap{max-width:430px;margin:auto}
+/* BACKGROUND = FOTO KAMU */
+.bg{background:url('bg.jpg') center top/cover no-repeat;min-height:100vh;padding:22px 16px;position:relative}
+.bg2{background:url('bg.jpg') center top/cover no-repeat;padding:22px 16px;min-height:100vh;position:relative}
+.isi{position:relative;z-index:2;padding-top:120px;padding-bottom:180px}
+.script{font-family:'Great Vibes',cursive;font-size:38px;color:#7a5516;text-shadow:0 1px 0 #fff}
+h1{font-family:'Cormorant Garamond',serif;font-size:82px;line-height:.9;color:#6b4a12;text-shadow:2px 2px 0 #fff,3px 3px 0 #e8d9a8;letter-spacing:2px}
+h2{font-family:'Cormorant Garamond',serif;font-size:36px;color:#6b4a12}
+.small{letter-spacing:4px;font-size:11px;color:#7a5516}
+.line{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px auto;color:#a17a2e}.line i{width:60px;height:1px;background:#a17a2e;display:block}
+.btn{background:linear-gradient(#a17a2e,#6b4a12);color:#fff;border:1px solid #e8c873;padding:16px 34px;border-radius:30px;letter-spacing:2px;font-size:12px;box-shadow:0 6px 18px rgba(0,0,0,.4);cursor:pointer}
+.box{background:rgba(255,253,244,.82);border:1px solid #b8963a;outline:1px solid #e8d9a8;outline-offset:3px;padding:18px;backdrop-filter:blur(1px)}
+.count{display:flex;justify-content:center;gap:8px}.count div{width:66px;padding:12px 0;background:#6b4a12;color:#ffeaa0;border:1px solid #e8c873}.count b{font-family:'Cormorant Garamond',serif;font-size:26px;display:block}.count span{font-size:9px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gallery img{width:100%;height:150px;object-fit:cover;border:2px solid #b8963a;background:#fff}
+input,textarea,select{width:100%;padding:14px;margin:6px 0;border:1px solid #d9c48a;background:rgba(255,255,255,.9);border-radius:8px;font-family:Jost}
+.foto{width:200px;height:260px;object-fit:cover;border:4px solid #b8963a;box-shadow:0 10px 25px rgba(0,0,0,.3)}
+</style></head><body><div class="wrap">
+
+<!-- COVER - FOTO KAMU -->
+<div class="bg" id="cover"><div class="isi" style="padding-top:95px">
 <p class="small">WALIMATUL KHITAN</p>
-<p class="script" style="margin-top:18px">The Khitanan of</p>
-<h1>[ NAMA ]</h1>
-<p style="font-size:22px;color:#b08d3e;margin:10px">🌿</p>
-<div class="line"></div>
-<p style="font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:3px;margin:6px">28 . 12 . 2026</p>
-<div class="line"></div>
-<div class="joglo">🛕</div>
-<p style="font-size:12px;line-height:1.8;color:#777">Dengan memohon rahmat Allah SWT,<br>kami mengundang Bapak / Ibu / Saudara/i</p>
-<b id="tamu" style="font-family:'Cormorant Garamond',serif;font-size:26px">Tamu Undangan</b>
-<br><br>
-<button onclick="document.getElementById('i').style.display='block';document.getElementById('cover').style.display='none';window.scrollTo(0,0)">BUKA UNDANGAN</button>
-<br><br>
-<p style="font-size:11px;color:#a17a2e">🌹 Perpaduan Tradisi & Keanggunan 🌹</p>
-</div>
-</div>
-<div id="i" style="display:none">
-<div class="b">
-<div class="frame">
-<p class="small">PUTRA KAMI</p>
-<h2>[ NAMA ]</h2>
-<div class="line"></div>
-<img src="foto1.jpg" style="width:200px;height:260px;object-fit:cover;border:3px solid #d9c48a;border-radius:4px">
-<p style="font-size:13px;line-height:1.9;color:#666">Dengan memohon rahmat Allah SWT,<br>kami mengkhitankan putra kami,</p>
-<p>Putra dari<br><b>[AYAH]</b><br>&<br><b>[IBU]</b></p>
-<div class="joglo">🛕</div>
-</div>
-</div>
-<div class="b">
-<div class="frame">
-<p class="script">Akad / Acara</p>
-<h2>Khitanan</h2>
-<div class="line"></div>
-<div class="gold-box">
-<b>Minggu, 28 Desember 2026</b><br>
-09.00 WIB — Selesai<br><br>
-Kediaman Bapak & Ibu<br>
-[TEMPAT]<br>
-[ALAMAT]
-</div>
-<br>
-<p style="font-size:13px">Dresscode: Batik / Sarimbit Coklat Emas</p>
-<p style="font-family:'Great Vibes',cursive;font-size:26px;color:#a17a2e">Menuju Hari</p>
-<div class="count">
-<div><b id="d">00</b><span>HARI</span></div>
-<div><b id="h">00</b><span>JAM</span></div>
-<div><b id="m">00</b><span>MENIT</span></div>
-<div><b id="s">00</b><span>DETIK</span></div>
-</div>
-<br>
-<a href="https://maps.google.com/?q=[ALAMAT]"><button>LIHAT LOKASI</button></a>
-</div>
-</div>
-<div class="b">
-<div class="frame">
-<p class="script">Khitan Journey</p>
-<h2>Perjalanan Alif</h2>
-<div class="line"></div>
-<div class="journey">
-<b>2019 •</b> Kelahiran Alif<br>
-<b>2023 •</b> Pertama Kali Mengaji<br>
-<b>2024 •</b> Belajar Mandiri & Berani<br>
-<b>2026 •</b> Siap Menuju Pendewasaan
-</div>
-<div class="line"></div>
-<p style="font-family:'Great Vibes',cursive;font-size:24px">Dengan doa, kami rayakan langkah ini</p>
-<div class="joglo">🛕</div>
-</div>
-</div>
-<div class="b">
-<h2>Galeri</h2>
-<div class="line"></div>
-<div class="gallery">
-<img src="foto1.jpg"><img src="foto1.jpg">
-<img src="foto1.jpg"><img src="foto1.jpg">
-</div>
-</div>
-<div class="b">
-<div class="frame">
-<p class="small">RSVP & DOA</p>
-<h2>Konfirmasi</h2>
-<div class="line"></div>
-<input placeholder="Nama Kamu">
-<select><option>Hadir</option><option>InsyaAllah Hadir</option><option>Berhalangan</option></select>
-<textarea placeholder="Tulis doa untuk si kecil"></textarea>
-<button onclick="alert('Terima kasih, doamu sudah terkirim')">KIRIM</button>
-</div>
-</div>
-<div class="b" style="border-bottom:0">
-<div class="frame">
-<p class="script">Terima Kasih</p>
-<h2>Matur Nuwun</h2>
-<div class="line"></div>
-<p style="font-size:13px;line-height:1.9;color:#666">Terima kasih atas kehadiran<br>dan doa yang diberikan.</p>
-<b>[AYAH] & [IBU]</b>
-<br><br>
-<div class="joglo">🛕</div>
-<p style="font-size:11px;color:#a17a2e">🌹 🌹 🌹</p>
-</div>
-</div>
+<p class="script" style="margin-top:14px">The Khitanan of</p>
+<h1>ALIF</h1>
+<p style="color:#a17a2e;font-size:20px;margin:8px">✦ 🌹 ✦</p>
+<div class="line"><i></i>◆<i></i></div>
+<p style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:700;letter-spacing:3px;color:#6b4a12">28 . 12 . 2026</p>
+<div class="line"><i></i>◆<i></i></div>
+<p style="font-size:12px;line-height:1.8;color:#5a3f1a">Dengan memohon rahmat Allah SWT,<br>kami mengundang Bapak / Ibu / Saudara/i</p>
+<b id="tamu" style="font-family:'Cormorant Garamond',serif;font-size:28px;color:#6b4a12;background:rgba(255,253,244,.8);padding:4px 16px;display:inline-block;margin-top:10px">Tamu Undangan</b><br><br>
+<button class="btn" onclick="document.getElementById('isi').style.display='block';document.getElementById('cover').style.display='none';window.scrollTo(0,0)">✦ BUKA UNDANGAN ✦</button>
+</div></div>
+
+<div id="isi" style="display:none">
+<div class="bg2"><div class="isi">
+<p class="script">Putra Kami</p><h2>ALIF</h2><div class="line"><i></i>◆<i></i></div>
+<img class="foto" src="foto1.jpg">
+<p style="font-size:13px;line-height:1.9;color:#5a3f1a;margin-top:14px">Dengan memohon rahmat Allah SWT,<br>kami mengkhitankan putra kami,<br><b>Muhammad Alif Pratama</b><br>Putra dari <b>[AYAH]</b> & <b>[IBU]</b></p>
+</div></div>
+
+<div class="bg2"><div class="isi">
+<p class="script">Akad / Acara</p><h2>Khitanan</h2><div class="line"><i></i>◆<i></i></div>
+<div class="box"><b>Minggu, 28 Desember 2026</b><br>09.00 WIB — Selesai<br><br>[TEMPAT]<br>[ALAMAT]<br>Tasikmalaya</div><br>
+<p style="font-size:13px">Dresscode: Batik / Coklat Emas</p><br>
+<div class="count"><div><b id="d">00</b><span>HARI</span></div><div><b id="h">00</b><span>JAM</span></div><div><b id="m">00</b><span>MENIT</span></div><div><b id="s">00</b><span>DETIK</span></div></div><br>
+<a href="https://maps.google.com/?q=[ALAMAT]"><button class="btn">LIHAT LOKASI</button></a>
+</div></div>
+
+<div class="bg2"><div class="isi">
+<p class="script">Khitan Journey</p><h2>Perjalanan Alif</h2><div class="line"><i></i>◆<i></i></div>
+<div class="box" style="text-align:left;line-height:2.3">
+<b>2019 •</b> Kelahiran Alif<br><b>2023 •</b> Pertama Kali Mengaji<br><b>2024 •</b> Belajar Mandiri & Berani<br><b>2026 •</b> Siap Menuju Pendewasaan
+</div><br><p class="script" style="font-size:28px">Dengan doa, kami rayakan langkah ini</p>
+</div></div>
+
+<div class="bg2"><div class="isi">
+<h2>Galeri</h2><div class="line"><i></i>◆<i></i></div>
+<div class="gallery"><img src="foto1.jpg"><img src="foto1.jpg"><img src="foto1.jpg"><img src="foto1.jpg"></div>
+</div></div>
+
+<div class="bg2"><div class="isi">
+<h2>Konfirmasi</h2><div class="line"><i></i>◆<i></i></div>
+<input placeholder="Nama Kamu"><select><option>Hadir</option><option>Berhalangan</option></select><textarea placeholder="Doa untuk Alif"></textarea>
+<button class="btn" onclick="alert('Doamu terkirim!')">KIRIM</button><br><br>
+<p class="script">Terima Kasih</p><h2>Matur Nuwun</h2><p style="margin-top:8px">[AYAH] & [IBU]</p>
+</div></div>
 </div>
 </div>
 <script>
-var p=new URLSearchParams(location.search);
-var to=p.get('to');
-if(to){document.getElementById('tamu').innerText=to}
+var p=new URLSearchParams(location.search);var t=p.get('to');if(t)document.getElementById('tamu').innerText=t;
 var target=new Date('2026-12-28T09:00:00').getTime();
-setInterval(function(){
-var n=new Date().getTime();var j=target-n;
-document.getElementById('d').innerText=Math.floor(j/86400000);
-document.getElementById('h').innerText=Math.floor(j%86400000/3600000);
-document.getElementById('m').innerText=Math.floor(j%3600000/60000);
-document.getElementById('s').innerText=Math.floor(j%60000/1000);
-},1000);
-</script>
-</body>
-</html>
+setInterval(function(){var j=target-new Date().getTime();document.getElementById('d').innerText=Math.floor(j/86400000);document.getElementById('h').innerText=Math.floor(j%86400000/3600000);document.getElementById('m').innerText=Math.floor(j%3600000/60000);document.getElementById('s').innerText=Math.floor(j%60000/1000);},1000);
+</script></body></html>
