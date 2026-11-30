@@ -4,80 +4,117 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Undangan Khitanan - Nadhif Muhammad Restu</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
-  body{
-    min-height:100vh;
-    background: #2b1a0e url('batik.jpg') center/cover no-repeat fixed;
-    display:flex;align-items:center;justify-content:center;
-    padding:18px;
-    font-family:'Cormorant Garamond', serif;
-  }
-  /* CARD - persis kayak di gambar */
-  .card{
-    width:100%;max-width:460px;min-height:92vh;
-    background:#fdf6e3;
-    background: radial-gradient(ellipse at center, #fffdf5 0%, #fdf3d8 55%, #f9eecb 100%);
-    position:relative;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    text-align:center;
-    padding:70px 28px 50px;
-    /* Bingkai batik coklat - gantiin bingkai motif di gambar */
-    border:10px solid #6b3d0f;
-    outline:3px solid #a67c2e;
-    outline-offset:-18px;
-    box-shadow:0 20px 50px rgba(0,0,0,.6), inset 0 0 0 6px #fdf6e3, inset 0 0 0 8px #8a5a1a;
-  }
-  /* Ornamen pojok */
-  .card::before,.card::after{
-    content:'✦';position:absolute;font-size:28px;color:#6b3d0f;
-  }
-  .card::before{top:12px;left:14px}
-  .card::after{bottom:12px;right:14px}
-  .top{font-size:22px;letter-spacing:.5px;color:#2b1a0e;margin-bottom:42px}
-  .name{
-    font-family:'Playfair Display', serif;
-    font-size:62px;line-height:.95;
-    color:#8a6a1a;
-    font-weight:500;
-  }
+  body{background:#2b1a0e url('batik.jpg') center/cover no-repeat fixed;font-family:'Cormorant Garamond',serif;color:#2b1a0e;display:flex;flex-direction:column;align-items:center;padding:18px}
+  .card{width:100%;max-width:460px;background:radial-gradient(ellipse at center,#fffdf5 0%,#fdf3d8 55%,#f9eecb 100%);position:relative;text-align:center;padding:55px 26px 45px;border:10px solid #6b3d0f;outline:3px solid #a67c2e;outline-offset:-18px;box-shadow:0 20px 50px rgba(0,0,0,.6), inset 0 0 0 6px #fdf6e3, inset 0 0 0 8px #8a5a1a;margin-bottom:18px}
+  .card::before,.card::after{content:'✦';position:absolute;font-size:26px;color:#6b3d0f}
+  .card::before{top:12px;left:14px}.card::after{bottom:12px;right:14px}
+  .top{font-size:22px;margin-bottom:22px}
+  .name{font-family:'Playfair Display',serif;font-size:48px;line-height:1;color:#8a6a1a;font-weight:500;margin-top:20px}
   .name span{display:block}
-  .name span:nth-child(2){font-size:60px}
-  .name span:nth-child(3){font-size:62px}
-  .date{font-size:24px;color:#222;margin-top:28px;letter-spacing:.3px}
-  .divider{width:60px;height:1px;background:#c9a44a;margin:38px auto 0}
-  .bottom{font-size:22px;color:#222;margin-top:22px}
-  .btn{
-    margin-top:48px;
-    background:#6b3d0f;color:#fff;
-    border:none;padding:13px 28px;border-radius:30px;
-    font-family:inherit;font-size:18px;letter-spacing:.5px;cursor:pointer;
-  }
-  @media(max-width:380px){
-    .name{font-size:52px}.name span:nth-child(2){font-size:50px}
-    .card{padding:50px 20px 40px}
-  }
+  .date{font-size:23px;margin-top:18px}
+  .divider{width:60px;height:1px;background:#c9a44a;margin:28px auto 0}
+  .bottom{font-size:22px;margin-top:18px}
+  h2{font-family:'Playfair Display',serif;color:#6b3d0f;font-size:30px;margin-bottom:14px;font-weight:500}
+  p{font-size:20px;line-height:1.5}
+  .small{font-size:17px;color:#555}
+  .count{display:flex;justify-content:center;gap:10px;margin-top:20px}
+  .count div{background:#6b3d0f;color:#fdf6e3;width:70px;padding:12px 0;border-radius:10px}
+  .count b{display:block;font-size:26px}.count span{font-size:14px}
+  .btn{display:inline-block;margin-top:22px;background:#6b3d0f;color:#fff;text-decoration:none;padding:13px 28px;border-radius:30px;font-size:18px;border:none;cursor:pointer}
+  .btn.outline{background:transparent;color:#6b3d0f;border:1.5px solid #6b3d0f}
+  input,select,textarea{width:100%;padding:12px;border:1px solid #c9a44a;background:#fffdf5;font-family:inherit;font-size:18px;margin-top:10px;border-radius:8px}
+  .hide{display:none}
+  .foto{width:220px;height:280px;object-fit:cover;border-radius:110px 110px 12px 12px;border:5px solid #a67c2e;outline:2px solid #6b3d0f;outline-offset:6px;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+  #musikBtn{position:fixed;bottom:20px;right:20px;width:52px;height:52px;border-radius:50%;background:#6b3d0f;color:#fff;border:2px solid #c9a44a;font-size:22px;cursor:pointer;z-index:99;box-shadow:0 5px 15px rgba(0,0,0,.4)}
+  @media(max-width:380px){.name{font-size:42px}.count div{width:60px}.foto{width:190px;height:240px}}
 </style>
 </head>
 <body>
 
-  <div class="card">
+  <!-- MUSIK INSTRUMENTAL JAWA - Gamelan -->
+  <audio id="lagu" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+    <source src="https://folkways-media.si.edu/audio/samples/folkways/FW04406/FW04406_08.mp3" type="audio/mpeg">
+  </audio>
+  <button id="musikBtn" class="hide" onclick="toggleMusik()">🎵</button>
+
+  <!-- 1. COVER - UDAH ADA FOTO -->
+  <div class="card" id="cover">
     <p class="top">Undangan Khitanan</p>
-
-    <h1 class="name">
-      <span>Nadhif</span>
-      <span>Muhammad</span>
-      <span>Restu</span>
-    </h1>
-
+    <img src="nadhif.jpg" class="foto" alt="Nadhif Muhammad Restu">
+    <h1 class="name"><span>Nadhif</span><span>Muhammad</span><span>Restu</span></h1>
     <p class="date">31 Desember 2026</p>
-
     <div class="divider"></div>
     <p class="bottom">Tasyakuran Khitanan</p>
-
-    <button class="btn" onclick="alert('Terima kasih sudah membuka undangan Nadhif 🤲')">Buka Undangan</button>
+    <button class="btn" onclick="buka()">Buka Undangan</button>
   </div>
 
+  <!-- 2. COUNTDOWN -->
+  <div class="card hide" id="isi">
+    <h2>Menuju Hari Bahagia</h2>
+    <div class="count">
+      <div><b id="d">0</b><span>Hari</span></div>
+      <div><b id="h">0</b><span>Jam</span></div>
+      <div><b id="m">0</b><span>Menit</span></div>
+      <div><b id="s">0</b><span>Detik</span></div>
+    </div>
+    <p style="margin-top:20px">Dengan memohon rahmat Allah SWT,<br>kami bermaksud mengundang Bapak / Ibu / Saudara/i<br>untuk hadir di acara khitanan putra kami.</p>
+    <p style="margin-top:14px">Putra tercinta dari<br><b>Bapak ... & Ibu ...</b></p>
+  </div>
+
+  <!-- 3. ACARA -->
+  <div class="card hide" id="acara">
+    <h2>Acara</h2>
+    <p><b>Tasyakuran Khitanan</b></p>
+    <p style="margin-top:14px">Kamis, 31 Desember 2026<br>Pukul 10.00 WIB - Selesai</p>
+    <div class="divider"></div>
+    <p style="margin-top:20px"><b>Lokasi</b></p>
+    <p>Kediaman Mempelai<br>Isi alamat lengkap di sini</p>
+    <a class="btn outline" href="https://maps.google.com/?q=Bandung" target="_blank">📍 Lihat Google Maps</a>
+  </div>
+
+  <!-- 4. RSVP -->
+  <div class="card hide" id="rsvp">
+    <h2>Konfirmasi Kehadiran</h2>
+    <input id="nama" placeholder="Nama Kamu">
+    <select id="hadir"><option value="Hadir">Hadir</option><option value="Berhalangan">Berhalangan</option></select>
+    <textarea id="pesan" rows="3" placeholder="Ucapan untuk Nadhif..."></textarea>
+    <button class="btn" onclick="kirimWA()">Kirim via WhatsApp</button>
+    <p class="small" style="margin-top:14px">Merupakan suatu kehormatan bagi kami<br>atas kehadiran Bapak / Ibu / Saudara/i.<br><br>- Keluarga Nadhif Muhammad Restu -</p>
+  </div>
+
+<script>
+  let main = false;
+  function buka(){
+    document.querySelectorAll('.hide').forEach(e=>e.classList.remove('hide'));
+    document.getElementById('isi').scrollIntoView({behavior:'smooth'});
+    const lagu = document.getElementById('lagu');
+    lagu.play().then(()=>{ main=true; document.getElementById('musikBtn').innerText='⏸️'; }).catch(()=>{});
+  }
+  function toggleMusik(){
+    const lagu = document.getElementById('lagu');
+    if(main){ lagu.pause(); main=false; document.getElementById('musikBtn').innerText='🎵'; }
+    else{ lagu.play(); main=true; document.getElementById('musikBtn').innerText='⏸️'; }
+  }
+  const target = new Date('2026-12-31T10:00:00').getTime();
+  setInterval(()=>{
+    const now = new Date().getTime(), selisih = target - now;
+    if(selisih < 0) return;
+    document.getElementById('d').innerText = Math.floor(selisih/(1000*60*60*24));
+    document.getElementById('h').innerText = Math.floor((selisih%(1000*60*60*24))/(1000*60*60));
+    document.getElementById('m').innerText = Math.floor((selisih%(1000*60*60))/(1000*60));
+    document.getElementById('s').innerText = Math.floor((selisih%(1000*60))/1000);
+  },1000);
+  function kirimWA(){
+    const nama = document.getElementById('nama').value || 'Tamu';
+    const hadir = document.getElementById('hadir').value;
+    const pesan = document.getElementById('pesan').value || '-';
+    const teks = `Halo, saya ${nama}, konfirmasi ${hadir} di acara Khitanan Nadhif Muhammad Restu. Pesan: ${pesan}`;
+    window.open('https://wa.me/6281234567890?text='+encodeURIComponent(teks),'_blank');
+  }
+</script>
 </body>
 </html>
