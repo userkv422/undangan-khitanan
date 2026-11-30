@@ -9,58 +9,39 @@
   *{margin:0;padding:0;box-sizing:border-box}
   body{
     font-family:'Cormorant Garamond',serif;color:#2b1a0e;
-    /* BATIK FULL KAYAK PREVIEW */
     background:#2b1a0e url('batik.jpg') center/cover no-repeat fixed;
     min-height:100dvh;
-    display:flex;flex-direction:column;align-items:center;
-    padding:18px 14px 30px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:14px;
   }
-  /* JUDUL DI LUAR KARTU - KAYAK PREVIEW */
   .judul-luar{
-    font-family:'Cormorant Garamond',serif;
     font-size:30px;color:#e8c97a;text-align:center;
     text-shadow:0 2px 8px rgba(0,0,0,.8);
-    margin:18px 0 16px;letter-spacing:.5px;
+    margin:0 0 14px;letter-spacing:.5px;
   }
-  /* KARTU PAS DI TENGAH */
   .card{
     width:100%;max-width:360px;
-    background:#fdf6e3;
+    min-height:78vh;
     background:radial-gradient(ellipse at center,#fffdf5 0%,#fdf3d8 60%,#f9eecb 100%);
     text-align:center;
     padding:28px 20px 30px;
     position:relative;
-    /* Bingkai coklat + gold tipis */
     border:2px solid #8a5a1a;
     box-shadow:0 0 0 6px #fdf6e3, 0 0 0 8px #a67c2e, 0 20px 40px rgba(0,0,0,.55);
     margin-bottom:22px;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
   }
-  /* Ornamen pojok batik - pake ✦ */
-  .card::before,.card::after{
-    content:'❀';position:absolute;font-size:28px;color:#6b3d0f;line-height:1;
-  }
-  .card::before{top:6px;left:8px}
-  .card::after{bottom:6px;right:8px}
-  /* FOTO OVAL GOLD MEWAH KAYAK PREVIEW */
+  .card::before,.card::after{content:'❀';position:absolute;font-size:26px;color:#6b3d0f}
+  .card::before{top:6px;left:8px}.card::after{bottom:6px;right:8px}
   .frame{
-    width:235px;height:310px;margin:0 auto;
-    padding:6px;background:#fff;border-radius:50%;
+    width:235px;height:310px;padding:6px;background:#fff;border-radius:50%;
     border:3px solid #c9a44a;
     box-shadow:0 0 0 2px #8a5a1a, 0 0 0 5px #e8c97a, 0 10px 25px rgba(0,0,0,.25);
     position:relative;
   }
-  .frame::before{
-    content:'✦';position:absolute;top:-18px;left:50%;transform:translateX(-50%);
-    font-size:22px;color:#a67c2e;background:#fdf6e3;padding:0 6px;
-  }
-  .foto{
-    width:100%;height:100%;object-fit:cover;object-position:top center;
-    border-radius:50%;display:block;
-  }
-  .name{
-    font-family:'Playfair Display',serif;font-size:32px;line-height:1.15;
-    color:#6b3d0f;font-weight:500;margin-top:22px;
-  }
+  .frame::before{content:'✦';position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:22px;color:#a67c2e;background:#fdf6e3;padding:0 6px}
+  .foto{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:50%;display:block}
+  .name{font-family:'Playfair Display',serif;font-size:32px;line-height:1.15;color:#6b3d0f;font-weight:500;margin-top:22px}
   .date{font-size:19px;margin-top:10px;color:#5a3d15}
   .bottom{font-size:19px;margin-top:12px}
   .divider{width:55px;height:1px;background:#c9a44a;margin:16px auto 0}
@@ -78,14 +59,8 @@
 </style>
 </head>
 <body>
-
-  <audio id="lagu" loop>
-    <source src="musik.mp3" type="audio/mpeg">
-    <source src="https://folkways-media.si.edu/audio/samples/folkways/FW04406/FW04406_08.mp3" type="audio/mpeg">
-  </audio>
+  <audio id="lagu" loop><source src="musik.mp3" type="audio/mpeg"><source src="https://folkways-media.si.edu/audio/samples/folkways/FW04406/FW04406_08.mp3" type="audio/mpeg"></audio>
   <button id="musikBtn" class="hide" onclick="toggleMusik()">🎵</button>
-
-  <!-- COVER - PERSIS PREVIEW -->
   <p class="judul-luar">Undangan Khitanan</p>
   <div class="card" id="cover">
     <div class="frame"><img src="nadhif.jpg" class="foto" alt="Nadhif"></div>
@@ -94,22 +69,13 @@
     <p class="bottom">Tasyakuran Khitanan</p>
     <button class="btn" onclick="buka()">Buka Undangan</button>
   </div>
-
-  <!-- COUNTDOWN -->
-  <div class="card hide" id="isi">
+  <div class="card hide" id="isi" style="min-height:auto">
     <h2>Menuju Hari Bahagia</h2>
-    <div class="count">
-      <div><b id="d">0</b><span>Hari</span></div>
-      <div><b id="h">0</b><span>Jam</span></div>
-      <div><b id="m">0</b><span>Menit</span></div>
-      <div><b id="s">0</b><span>Detik</span></div>
-    </div>
+    <div class="count"><div><b id="d">0</b><span>Hari</span></div><div><b id="h">0</b><span>Jam</span></div><div><b id="m">0</b><span>Menit</span></div><div><b id="s">0</b><span>Detik</span></div></div>
     <p style="margin-top:18px">Dengan memohon rahmat Allah SWT,<br>kami bermaksud mengundang Bapak / Ibu / Saudara/i<br>untuk hadir di acara khitanan putra kami.</p>
     <p style="margin-top:12px">Putra tercinta dari<br><b>Bapak ... & Ibu ...</b></p>
   </div>
-
-  <!-- ACARA -->
-  <div class="card hide" id="acara">
+  <div class="card hide" id="acara" style="min-height:auto">
     <h2>Acara</h2>
     <p><b>Tasyakuran Khitanan</b></p>
     <p style="margin-top:12px">Kamis, 31 Desember 2026<br>Pukul 10.00 WIB - Selesai</p>
@@ -118,9 +84,7 @@
     <p>Isi alamat lengkap di sini</p>
     <a class="btn outline" href="https://maps.google.com/?q=Bandung" target="_blank">📍 Lihat Google Maps</a>
   </div>
-
-  <!-- RSVP -->
-  <div class="card hide" id="rsvp">
+  <div class="card hide" id="rsvp" style="min-height:auto">
     <h2>Konfirmasi Kehadiran</h2>
     <input id="nama" placeholder="Nama Kamu">
     <select id="hadir"><option>Hadir</option><option>Berhalangan</option></select>
@@ -128,34 +92,13 @@
     <button class="btn" onclick="kirimWA()">Kirim via WhatsApp</button>
     <p class="small" style="margin-top:14px">- Keluarga Nadhif Muhammad Restu -</p>
   </div>
-
 <script>
   let main=false;
-  function buka(){
-    document.querySelectorAll('.hide').forEach(e=>e.classList.remove('hide'));
-    document.getElementById('isi').scrollIntoView({behavior:'smooth'});
-    const l=document.getElementById('lagu');
-    l.play().then(()=>{main=true;document.getElementById('musikBtn').innerText='⏸️'}).catch(()=>{});
-  }
-  function toggleMusik(){
-    const l=document.getElementById('lagu');
-    if(main){l.pause();main=false;document.getElementById('musikBtn').innerText='🎵'}
-    else{l.play();main=true;document.getElementById('musikBtn').innerText='⏸️'}
-  }
+  function buka(){document.querySelectorAll('.hide').forEach(e=>e.classList.remove('hide'));document.getElementById('isi').scrollIntoView({behavior:'smooth'});const l=document.getElementById('lagu');l.play().then(()=>{main=true;document.getElementById('musikBtn').innerText='⏸️'}).catch(()=>{});}
+  function toggleMusik(){const l=document.getElementById('lagu');if(main){l.pause();main=false;document.getElementById('musikBtn').innerText='🎵'}else{l.play();main=true;document.getElementById('musikBtn').innerText='⏸️'}}
   const target=new Date('2026-12-31T10:00:00').getTime();
-  setInterval(()=>{
-    const s=target-new Date().getTime();if(s<0)return;
-    document.getElementById('d').innerText=Math.floor(s/(1000*60*60*24));
-    document.getElementById('h').innerText=Math.floor((s%(1000*60*60*24))/(1000*60*60));
-    document.getElementById('m').innerText=Math.floor((s%(1000*60*60))/(1000*60));
-    document.getElementById('s').innerText=Math.floor((s%(1000*60))/1000);
-  },1000);
-  function kirimWA(){
-    const n=document.getElementById('nama').value||'Tamu';
-    const h=document.getElementById('hadir').value;
-    const p=document.getElementById('pesan').value||'-';
-    window.open('https://wa.me/6281234567890?text='+encodeURIComponent(`Halo, saya ${n}, konfirmasi ${h} di acara Khitanan Nadhif. Pesan: ${p}`),'_blank');
-  }
+  setInterval(()=>{const s=target-new Date().getTime();if(s<0)return;document.getElementById('d').innerText=Math.floor(s/(1000*60*60*24));document.getElementById('h').innerText=Math.floor((s%(1000*60*60*24))/(1000*60*60));document.getElementById('m').innerText=Math.floor((s%(1000*60*60))/(1000*60));document.getElementById('s').innerText=Math.floor((s%(1000*60))/1000);},1000);
+  function kirimWA(){const n=document.getElementById('nama').value||'Tamu';const h=document.getElementById('hadir').value;const p=document.getElementById('pesan').value||'-';window.open('https://wa.me/6281234567890?text='+encodeURIComponent(`Halo, saya ${n}, konfirmasi ${h} di acara Khitanan Nadhif. Pesan: ${p}`),'_blank');}
 </script>
 </body>
 </html>
