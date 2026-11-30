@@ -3,77 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khitanan Arya - Undangan</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<title>Undangan Khitanan - Nadhif Muhammad Restu</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Poppins',sans-serif;background:#f3e9d8;color:#3d2b1f}
-h1,h2{font-family:'Playfair Display',serif}.cover{min-height:100vh;background:url('bg2.jpg') center top/cover no-repeat;display:flex;align-items:flex-start;justify-content:center;padding:45px 20px 20px;text-align:center;position:relative}
-.cover::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom, rgba(255,250,240,.15), rgba(255,250,240,0))}
-.cover-box{position:relative;z-index:2;background:rgba(255,252,245,.88);border:2px solid #b9975b;border-radius:22px;padding:32px 22px;max-width:420px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.15)}
-.cover-box small{letter-spacing:3px;color:#8a6d3b;font-size:11px}
-.cover-box h1{font-size:34px;line-height:1.15;margin:12px 0;color:#5b3a1a}
-.cover-box p{font-size:13px;line-height:1.6}
-.btn{display:inline-block;margin-top:18px;background:#6b3a1f;color:#fff;padding:12px 28px;border-radius:30px;text-decoration:none;font-weight:600;font-size:14px}
-.page{min-height:100vh;background:url('bg2.jpg') center/cover fixed;padding:22px 16px;display:flex;align-items:center;justify-content:center}
-.card{background:rgba(255,252,245,.92);border:1.5px solid #c9a86a;border-radius:20px;padding:28px 20px;max-width:460px;width:100%;text-align:center;box-shadow:0 8px 25px rgba(0,0,0,.12)}
-.card h2{font-size:24px;color:#5b3a1a;margin-bottom:12px}
-.card p{font-size:13.5px;line-height:1.7}
-.divider{width:50px;height:2px;background:#c9a86a;margin:14px auto}
-.nama{font-size:26px;font-family:'Playfair Display',serif;color:#6b3a1f}
-.tgl{background:#6b3a1f;color:#fff;border-radius:14px;padding:14px;margin:16px 0}
-.tgl b{font-size:28px}
-.maps{display:inline-block;margin-top:12px;background:#fff;border:1px solid #c9a86a;color:#6b3a1f;padding:10px 18px;border-radius:20px;text-decoration:none;font-size:13px}
-input,textarea{width:100%;padding:11px;border-radius:10px;border:1px solid #d9c8a8;margin-top:8px;font-family:'Poppins',sans-serif}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    min-height:100vh;
+    background: #2b1a0e url('batik.jpg') center/cover no-repeat fixed;
+    display:flex;align-items:center;justify-content:center;
+    padding:18px;
+    font-family:'Cormorant Garamond', serif;
+  }
+  /* CARD - persis kayak di gambar */
+  .card{
+    width:100%;max-width:460px;min-height:92vh;
+    background:#fdf6e3;
+    background: radial-gradient(ellipse at center, #fffdf5 0%, #fdf3d8 55%, #f9eecb 100%);
+    position:relative;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;
+    padding:70px 28px 50px;
+    /* Bingkai batik coklat - gantiin bingkai motif di gambar */
+    border:10px solid #6b3d0f;
+    outline:3px solid #a67c2e;
+    outline-offset:-18px;
+    box-shadow:0 20px 50px rgba(0,0,0,.6), inset 0 0 0 6px #fdf6e3, inset 0 0 0 8px #8a5a1a;
+  }
+  /* Ornamen pojok */
+  .card::before,.card::after{
+    content:'✦';position:absolute;font-size:28px;color:#6b3d0f;
+  }
+  .card::before{top:12px;left:14px}
+  .card::after{bottom:12px;right:14px}
+  .top{font-size:22px;letter-spacing:.5px;color:#2b1a0e;margin-bottom:42px}
+  .name{
+    font-family:'Playfair Display', serif;
+    font-size:62px;line-height:.95;
+    color:#8a6a1a;
+    font-weight:500;
+  }
+  .name span{display:block}
+  .name span:nth-child(2){font-size:60px}
+  .name span:nth-child(3){font-size:62px}
+  .date{font-size:24px;color:#222;margin-top:28px;letter-spacing:.3px}
+  .divider{width:60px;height:1px;background:#c9a44a;margin:38px auto 0}
+  .bottom{font-size:22px;color:#222;margin-top:22px}
+  .btn{
+    margin-top:48px;
+    background:#6b3d0f;color:#fff;
+    border:none;padding:13px 28px;border-radius:30px;
+    font-family:inherit;font-size:18px;letter-spacing:.5px;cursor:pointer;
+  }
+  @media(max-width:380px){
+    .name{font-size:52px}.name span:nth-child(2){font-size:50px}
+    .card{padding:50px 20px 40px}
+  }
 </style>
 </head>
 <body>
 
-<div class="cover" id="cover">
-<div class="cover-box">
-  <br><small>UNDANGAN KHITANAN</small>
-    <p style="margin-top:10px">Dengan memohon rahmat Allah SWT</p>
-    <h1>Arya<br>Pradana</h1>
-    <p>Putra dari Bapak & Ibu<br><b>Bapak ... & Ibu ...</b></p>
-    <p style="margin-top:10px;color:#8a6d3b"><b>Minggu, 14 Desember 2026</b></p>
-    <a class="btn" href="#acara" onclick="document.getElementById('acara').scrollIntoView({behavior:'smooth'})">BUKA UNDANGAN</a>
-    <p style="font-size:11px;margin-top:14px;color:#888">Kepada Yth. Bapak/Ibu/Saudara/i</p>
-  </div>
-</div>
-
-<div class="page" id="acara">
   <div class="card">
-    <h2>Putra Kami</h2>
-    <div class="divider"></div>
-    <p>Dengan penuh syukur, kami bermaksud mengkhitankan putra kami tercinta:</p>
-<img src="foto1.jpg" style="width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid #c9a86a;margin:10px auto;display:block">
-<p class="nama" style="margin-top:14px">Arya Pradana</p>
-    <p style="margin-top:6px">Putra Pertama dari<br><b>Bapak ... & Ibu ...</b></p>
-    <div class="divider"></div>
-    <p>Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
-  </div>
-</div>
+    <p class="top">Undangan Khitanan</p>
 
-<div class="page">
-  <div class="card">
-    <h2>Waktu & Tempat</h2>
-    <div class="divider"></div>
-    <div class="tgl"><small>AHAD</small><br><b>14</b><br>DESEMBER 2026<br><small>08.00 WIB - Selesai</small></div>
-    <p><b>Kediaman Mempelai</b><br>Jl. ... , Tasikmalaya<br>Jawa Barat</p>
-    <a class="maps" href="https://maps.google.com/?q=Tasikmalaya" target="_blank">📍 Lihat Google Maps</a>
-  </div>
-</div>
+    <h1 class="name">
+      <span>Nadhif</span>
+      <span>Muhammad</span>
+      <span>Restu</span>
+    </h1>
 
-<div class="page">
-  <div class="card">
-    <h2>Konfirmasi Kehadiran</h2>
+    <p class="date">31 Desember 2026</p>
+
     <div class="divider"></div>
-    <input placeholder="Nama Anda">
-    <textarea placeholder="Ucapan / Doa untuk Arya" rows="3"></textarea>
-    <a class="btn" href="#" onclick="alert('Terima kasih! Doa Anda sudah terkirim.');return false;">KIRIM DOA</a>
-    <p style="font-size:11px;margin-top:14px;color:#888">Kami yang berbahagia,<br><b>Keluarga Bapak ...</b></p>
+    <p class="bottom">Tasyakuran Khitanan</p>
+
+    <button class="btn" onclick="alert('Terima kasih sudah membuka undangan Nadhif 🤲')">Buka Undangan</button>
   </div>
-</div>
 
 </body>
 </html>
