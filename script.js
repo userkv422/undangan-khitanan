@@ -34,9 +34,16 @@ function bukaUndangan(){
     </div>
   `;
   document.getElementById('isi').scrollIntoView({behavior:'smooth'});
-  const l = document.getElementById('lagu');
-  l.play().then(()=>{ main=true; document.getElementById('musikBtn').classList.remove('musik-hide'); document.getElementById('musikBtn').innerText='⏸️'; }).catch(()=>{});
-  startCountdown();
+
+  // GULIR OTOMATIS KE BAWAH
+  let pos = window.scrollY;
+  let auto = setInterval(()=>{
+    pos += 2;
+    window.scrollTo(0, pos);
+    // berhenti kalo udah mentok bawah atau user sentuh layar
+    if(pos >= document.body.scrollHeight - window.innerHeight) clearInterval(auto);
+  }, 20);
+  document.addEventListener('touchstart', ()=> clearInterval(auto), {once:true});
 }
 
 function toggleMusik(){
