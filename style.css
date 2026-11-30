@@ -2,35 +2,40 @@
 body{
   font-family:'Cormorant Garamond',serif;
   background:#2b1a0e url('batik.jpg') center/cover no-repeat fixed;
-  min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  padding:14px;
+  min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;
+  /* DULU center, SEKARANG atas, BIAR BISA DI-GULIR */
+  justify-content:flex-start;
+  padding:16px 10px 30px;
 }
-.judul-luar{font-size:30px;color:#e8c97a;text-align:center;text-shadow:0 2px 8px #000;margin-bottom:14px}
+.judul-luar{font-size:32px;color:#e8c97a;text-align:center;text-shadow:0 2px 8px #000;margin:8px 0 16px}
 .kotak{
-  width:100%;max-width:360px;
-  /* KOTAK TRANSPARAN */
-  background:rgba(253,246,227,0.92);
-  backdrop-filter:blur(2px);
-  text-align:center;padding:28px 20px 30px;
+  /* GEDEIN DISINI */
+  width:94vw;max-width:430px;
+  background:rgba(253,246,227,0.94);
+  text-align:center;
+  padding:36px 24px 38px;
   border:2px solid #8a5a1a;
-  box-shadow:0 0 0 6px rgba(253,246,227,0.92), 0 0 0 8px #a67c2e, 0 20px 40px rgba(0,0,0,.5);
+  box-shadow:0 0 0 6px rgba(253,246,227,0.94), 0 0 0 8px #a67c2e, 0 20px 40px rgba(0,0,0,.5);
   display:flex;flex-direction:column;align-items:center;justify-content:center;
-  margin-bottom:20px;
+  margin-bottom:22px;
 }
-.frame{width:225px;height:295px;padding:5px;background:#fff;border-radius:50%;border:3px solid #c9a44a;box-shadow:0 0 0 2px #8a5a1a, 0 0 0 5px #e8c97a}
+/* COVER GEDE, SE-LAYAR */
+#cover{min-height:88vh}
+.frame{width:260px;height:340px;padding:5px;background:#fff;border-radius:50%;border:3px solid #c9a44a;box-shadow:0 0 0 2px #8a5a1a, 0 0 0 5px #e8c97a}
 .foto{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50%;display:block}
-.nama{font-family:'Playfair Display',serif;font-size:31px;color:#6b3d0f;margin-top:20px;line-height:1.2}
-.tanggal{font-size:19px;margin-top:10px}
-.sub{font-size:19px;margin-top:10px}
-h2{font-family:'Playfair Display',serif;color:#6b3d0f;font-size:27px;margin-bottom:12px}
-p{font-size:19px;line-height:1.5}
-.small{font-size:16px;color:#555}
-.count{display:flex;justify-content:center;gap:8px;margin-top:14px}
-.count div{background:#6b3d0f;color:#fdf6e3;width:66px;padding:10px 0;border-radius:10px}
-.count b{display:block;font-size:22px}.count span{font-size:13px}
-.btn{margin-top:20px;background:#7a5a2e;color:#fff;border:none;padding:12px 30px;border-radius:30px;font-size:18px;cursor:pointer;text-decoration:none;display:inline-block}
+.nama{font-family:'Playfair Display',serif;font-size:36px;color:#6b3d0f;margin-top:22px;line-height:1.2}
+.tanggal{font-size:21px;margin-top:12px}
+.sub{font-size:21px;margin-top:10px}
+h2{font-family:'Playfair Display',serif;color:#6b3d0f;font-size:30px;margin-bottom:14px}
+p{font-size:20px;line-height:1.55}
+.small{font-size:17px;color:#555}
+.count{display:flex;justify-content:center;gap:10px;margin-top:16px}
+.count div{background:#6b3d0f;color:#fdf6e3;width:74px;padding:12px 0;border-radius:10px}
+.count b{display:block;font-size:26px}.count span{font-size:14px}
+.btn{margin-top:22px;background:#7a5a2e;color:#fff;border:none;padding:14px 36px;border-radius:30px;font-size:19px;cursor:pointer;text-decoration:none;display:inline-block}
 .btn.outline{background:transparent;color:#6b3d0f;border:1.5px solid #6b3d0f}
-input,select,textarea{width:100%;padding:12px;border:1px solid #c9a44a;background:#fffdf5;font-family:inherit;font-size:18px;margin-top:10px;border-radius:8px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #c9a44a;background:#fffdf5;font-family:inherit;font-size:19px;margin-top:12px;border-radius:8px}
 .divider{width:55px;height:1px;background:#c9a44a;margin:16px auto 0}
 #musikBtn{position:fixed;bottom:18px;right:18px;width:52px;height:52px;border-radius:50%;background:#6b3d0f;color:#fff;border:2px solid #c9a44a;font-size:22px;z-index:99}
 .musik-hide{display:none}
