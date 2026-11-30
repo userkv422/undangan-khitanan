@@ -9,48 +9,72 @@
   *{margin:0;padding:0;box-sizing:border-box}
   body{
     font-family:'Cormorant Garamond',serif;color:#2b1a0e;
-    min-height:100vh;display:flex;flex-direction:column;align-items:center;
-    background:#1a0f06;
-    /* Batik dibikin gelap + blur biar ga rame */
+    /* BATIK FULL KAYAK PREVIEW */
+    background:#2b1a0e url('batik.jpg') center/cover no-repeat fixed;
+    min-height:100dvh;
+    display:flex;flex-direction:column;align-items:center;
+    padding:18px 14px 30px;
+  }
+  /* JUDUL DI LUAR KARTU - KAYAK PREVIEW */
+  .judul-luar{
+    font-family:'Cormorant Garamond',serif;
+    font-size:30px;color:#e8c97a;text-align:center;
+    text-shadow:0 2px 8px rgba(0,0,0,.8);
+    margin:18px 0 16px;letter-spacing:.5px;
+  }
+  /* KARTU PAS DI TENGAH */
+  .card{
+    width:100%;max-width:360px;
+    background:#fdf6e3;
+    background:radial-gradient(ellipse at center,#fffdf5 0%,#fdf3d8 60%,#f9eecb 100%);
+    text-align:center;
+    padding:28px 20px 30px;
+    position:relative;
+    /* Bingkai coklat + gold tipis */
+    border:2px solid #8a5a1a;
+    box-shadow:0 0 0 6px #fdf6e3, 0 0 0 8px #a67c2e, 0 20px 40px rgba(0,0,0,.55);
+    margin-bottom:22px;
+  }
+  /* Ornamen pojok batik - pake ✦ */
+  .card::before,.card::after{
+    content:'❀';position:absolute;font-size:28px;color:#6b3d0f;line-height:1;
+  }
+  .card::before{top:6px;left:8px}
+  .card::after{bottom:6px;right:8px}
+  /* FOTO OVAL GOLD MEWAH KAYAK PREVIEW */
+  .frame{
+    width:235px;height:310px;margin:0 auto;
+    padding:6px;background:#fff;border-radius:50%;
+    border:3px solid #c9a44a;
+    box-shadow:0 0 0 2px #8a5a1a, 0 0 0 5px #e8c97a, 0 10px 25px rgba(0,0,0,.25);
     position:relative;
   }
-  body::before{
-    content:'';position:fixed;inset:0;
-    background:url('batik.jpg') center/cover no-repeat;
-    filter:brightness(.45) blur(1px);
-    z-index:-1;
+  .frame::before{
+    content:'✦';position:absolute;top:-18px;left:50%;transform:translateX(-50%);
+    font-size:22px;color:#a67c2e;background:#fdf6e3;padding:0 6px;
   }
-  .card{
-    width:calc(100% - 28px);max-width:430px;
-    background:radial-gradient(ellipse at center,#fffdf5 0%,#fdf3d8 55%,#f9eecb 100%);
-    text-align:center;
-    padding:38px 22px 32px;
-    border:8px solid #6b3d0f;outline:2px solid #a67c2e;outline-offset:-14px;
-    box-shadow:0 20px 50px rgba(0,0,0,.6);
-    margin:14px 0;
-    /* Biar kartu full kayak preview */
-    min-height:calc(100vh - 28px);
-    display:flex;flex-direction:column;justify-content:center;align-items:center;
+  .foto{
+    width:100%;height:100%;object-fit:cover;object-position:top center;
+    border-radius:50%;display:block;
   }
-  .card.auto{min-height:auto;justify-content:flex-start;padding:48px 22px 42px}
-  .top{font-size:20px;letter-spacing:1px}
-  .name{font-family:'Playfair Display',serif;font-size:46px;line-height:1.05;color:#8a6a1a;font-weight:600;margin-top:16px}
-  .name span{display:block}
-  .date{font-size:20px;margin-top:16px}
-  .divider{width:70px;height:1px;background:#c9a44a;margin:22px auto 0}
-  .bottom{font-size:20px;margin-top:16px}
-  h2{font-family:'Playfair Display',serif;color:#6b3d0f;font-size:28px;margin-bottom:12px;font-weight:500}
+  .name{
+    font-family:'Playfair Display',serif;font-size:32px;line-height:1.15;
+    color:#6b3d0f;font-weight:500;margin-top:22px;
+  }
+  .date{font-size:19px;margin-top:10px;color:#5a3d15}
+  .bottom{font-size:19px;margin-top:12px}
+  .divider{width:55px;height:1px;background:#c9a44a;margin:16px auto 0}
+  h2{font-family:'Playfair Display',serif;color:#6b3d0f;font-size:27px;margin-bottom:12px}
   p{font-size:19px;line-height:1.5}
   .small{font-size:16px;color:#555}
-  .count{display:flex;justify-content:center;gap:9px;margin-top:18px}
-  .count div{background:#6b3d0f;color:#fdf6e3;width:68px;padding:11px 0;border-radius:10px}
-  .count b{display:block;font-size:24px}.count span{font-size:13px}
-  .btn{display:inline-block;margin-top:22px;background:#6b3d0f;color:#fff;text-decoration:none;padding:13px 28px;border-radius:30px;font-size:18px;border:none;cursor:pointer}
+  .count{display:flex;justify-content:center;gap:8px;margin-top:16px}
+  .count div{background:#6b3d0f;color:#fdf6e3;width:66px;padding:11px 0;border-radius:10px}
+  .count b{display:block;font-size:23px}.count span{font-size:13px}
+  .btn{margin-top:22px;background:#7a5a2e;color:#fff;border:none;padding:13px 32px;border-radius:30px;font-size:18px;cursor:pointer;text-decoration:none;display:inline-block}
   .btn.outline{background:transparent;color:#6b3d0f;border:1.5px solid #6b3d0f}
   input,select,textarea{width:100%;padding:12px;border:1px solid #c9a44a;background:#fffdf5;font-family:inherit;font-size:18px;margin-top:10px;border-radius:8px}
   .hide{display:none}
-  .foto{width:240px;height:300px;object-fit:cover;object-position:top;border-radius:120px 120px 14px 14px;border:5px solid #a67c2e;outline:2px solid #6b3d0f;outline-offset:6px;box-shadow:0 10px 25px rgba(0,0,0,.25);margin-top:18px}
-  #musikBtn{position:fixed;bottom:20px;right:20px;width:52px;height:52px;border-radius:50%;background:#6b3d0f;color:#fff;border:2px solid #c9a44a;font-size:22px;cursor:pointer;z-index:99}
+  #musikBtn{position:fixed;bottom:18px;right:18px;width:52px;height:52px;border-radius:50%;background:#6b3d0f;color:#fff;border:2px solid #c9a44a;font-size:22px;z-index:99;cursor:pointer}
 </style>
 </head>
 <body>
@@ -61,19 +85,18 @@
   </audio>
   <button id="musikBtn" class="hide" onclick="toggleMusik()">🎵</button>
 
-  <!-- COVER -->
+  <!-- COVER - PERSIS PREVIEW -->
+  <p class="judul-luar">Undangan Khitanan</p>
   <div class="card" id="cover">
-    <p class="top">Undangan Khitanan</p>
-    <img src="nadhif.jpg" class="foto" alt="Nadhif Muhammad Restu">
-    <h1 class="name"><span>Nadhif</span><span>Muhammad</span><span>Restu</span></h1>
+    <div class="frame"><img src="nadhif.jpg" class="foto" alt="Nadhif"></div>
+    <h1 class="name">Nadhif Muhammad Restu</h1>
     <p class="date">31 Desember 2026</p>
-    <div class="divider"></div>
     <p class="bottom">Tasyakuran Khitanan</p>
     <button class="btn" onclick="buka()">Buka Undangan</button>
   </div>
 
   <!-- COUNTDOWN -->
-  <div class="card auto hide" id="isi">
+  <div class="card hide" id="isi">
     <h2>Menuju Hari Bahagia</h2>
     <div class="count">
       <div><b id="d">0</b><span>Hari</span></div>
@@ -81,59 +104,57 @@
       <div><b id="m">0</b><span>Menit</span></div>
       <div><b id="s">0</b><span>Detik</span></div>
     </div>
-    <p style="margin-top:20px">Dengan memohon rahmat Allah SWT,<br>kami bermaksud mengundang Bapak / Ibu / Saudara/i<br>untuk hadir di acara khitanan putra kami.</p>
-    <p style="margin-top:14px">Putra tercinta dari<br><b>Bapak ... & Ibu ...</b></p>
+    <p style="margin-top:18px">Dengan memohon rahmat Allah SWT,<br>kami bermaksud mengundang Bapak / Ibu / Saudara/i<br>untuk hadir di acara khitanan putra kami.</p>
+    <p style="margin-top:12px">Putra tercinta dari<br><b>Bapak ... & Ibu ...</b></p>
   </div>
 
   <!-- ACARA -->
-  <div class="card auto hide" id="acara">
+  <div class="card hide" id="acara">
     <h2>Acara</h2>
     <p><b>Tasyakuran Khitanan</b></p>
-    <p style="margin-top:14px">Kamis, 31 Desember 2026<br>Pukul 10.00 WIB - Selesai</p>
+    <p style="margin-top:12px">Kamis, 31 Desember 2026<br>Pukul 10.00 WIB - Selesai</p>
     <div class="divider"></div>
-    <p style="margin-top:20px"><b>Lokasi</b></p>
-    <p>Kediaman Mempelai<br>Isi alamat lengkap di sini</p>
+    <p style="margin-top:16px"><b>Lokasi</b></p>
+    <p>Isi alamat lengkap di sini</p>
     <a class="btn outline" href="https://maps.google.com/?q=Bandung" target="_blank">📍 Lihat Google Maps</a>
   </div>
 
   <!-- RSVP -->
-  <div class="card auto hide" id="rsvp">
+  <div class="card hide" id="rsvp">
     <h2>Konfirmasi Kehadiran</h2>
     <input id="nama" placeholder="Nama Kamu">
-    <select id="hadir"><option value="Hadir">Hadir</option><option value="Berhalangan">Berhalangan</option></select>
+    <select id="hadir"><option>Hadir</option><option>Berhalangan</option></select>
     <textarea id="pesan" rows="3" placeholder="Ucapan untuk Nadhif..."></textarea>
     <button class="btn" onclick="kirimWA()">Kirim via WhatsApp</button>
-    <p class="small" style="margin-top:14px">Merupakan suatu kehormatan bagi kami<br>atas kehadiran Bapak / Ibu / Saudara/i.<br><br>- Keluarga Nadhif Muhammad Restu -</p>
+    <p class="small" style="margin-top:14px">- Keluarga Nadhif Muhammad Restu -</p>
   </div>
 
 <script>
-  let main = false;
+  let main=false;
   function buka(){
     document.querySelectorAll('.hide').forEach(e=>e.classList.remove('hide'));
     document.getElementById('isi').scrollIntoView({behavior:'smooth'});
-    const lagu = document.getElementById('lagu');
-    lagu.play().then(()=>{ main=true; document.getElementById('musikBtn').innerText='⏸️'; }).catch(()=>{});
+    const l=document.getElementById('lagu');
+    l.play().then(()=>{main=true;document.getElementById('musikBtn').innerText='⏸️'}).catch(()=>{});
   }
   function toggleMusik(){
-    const lagu = document.getElementById('lagu');
-    if(main){ lagu.pause(); main=false; document.getElementById('musikBtn').innerText='🎵'; }
-    else{ lagu.play(); main=true; document.getElementById('musikBtn').innerText='⏸️'; }
+    const l=document.getElementById('lagu');
+    if(main){l.pause();main=false;document.getElementById('musikBtn').innerText='🎵'}
+    else{l.play();main=true;document.getElementById('musikBtn').innerText='⏸️'}
   }
-  const target = new Date('2026-12-31T10:00:00').getTime();
+  const target=new Date('2026-12-31T10:00:00').getTime();
   setInterval(()=>{
-    const now = new Date().getTime(), selisih = target - now;
-    if(selisih < 0) return;
-    document.getElementById('d').innerText = Math.floor(selisih/(1000*60*60*24));
-    document.getElementById('h').innerText = Math.floor((selisih%(1000*60*60*24))/(1000*60*60));
-    document.getElementById('m').innerText = Math.floor((selisih%(1000*60*60))/(1000*60));
-    document.getElementById('s').innerText = Math.floor((selisih%(1000*60))/1000);
+    const s=target-new Date().getTime();if(s<0)return;
+    document.getElementById('d').innerText=Math.floor(s/(1000*60*60*24));
+    document.getElementById('h').innerText=Math.floor((s%(1000*60*60*24))/(1000*60*60));
+    document.getElementById('m').innerText=Math.floor((s%(1000*60*60))/(1000*60));
+    document.getElementById('s').innerText=Math.floor((s%(1000*60))/1000);
   },1000);
   function kirimWA(){
-    const nama = document.getElementById('nama').value || 'Tamu';
-    const hadir = document.getElementById('hadir').value;
-    const pesan = document.getElementById('pesan').value || '-';
-    const teks = `Halo, saya ${nama}, konfirmasi ${hadir} di acara Khitanan Nadhif Muhammad Restu. Pesan: ${pesan}`;
-    window.open('https://wa.me/6281234567890?text='+encodeURIComponent(teks),'_blank');
+    const n=document.getElementById('nama').value||'Tamu';
+    const h=document.getElementById('hadir').value;
+    const p=document.getElementById('pesan').value||'-';
+    window.open('https://wa.me/6281234567890?text='+encodeURIComponent(`Halo, saya ${n}, konfirmasi ${h} di acara Khitanan Nadhif. Pesan: ${p}`),'_blank');
   }
 </script>
 </body>
